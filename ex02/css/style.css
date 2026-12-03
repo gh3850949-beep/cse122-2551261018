@@ -1,3 +1,14 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #F5F5F5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
 .banner{
     
     background:  linear-gradient(160deg, #C9A227, #A8861B);
