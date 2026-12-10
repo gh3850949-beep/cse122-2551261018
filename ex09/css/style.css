@@ -1,0 +1,77 @@
+.the-cv{
+    width: 860px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+     overflow: hidden;
+     background-color: #FFFFFF;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+}
+.cot-trai{
+    color:#FFFFFF;
+    background: linear-gradient(180deg, #1565C0,#0d3f7a);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 16px;
+}
+.cot-trai ul{
+    width: 100%;
+    list-style: none;
+    text-align: left;
+    padding: 0 24px;
+    margin-top: 20px;
+}
+.cot-trai li{
+    margin-bottom: 10px;
+
+}
+.ds-ky-nang{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+}
+.the-ky-nang{
+    background-color: #dbeafe;
+    color: #1565C0;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 999px;
+
+}
+.avatar{
+    background: #FFFFFF;
+    color: #1565C0;
+    border-radius:50%;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    width:110px;
+    height: 110px;
+    font-size: 36px;
+    font-weight: 700;
+}
+.cot-phai h3{
+    color: #1565C0;
+    border-bottom: 2px solid #e3ebf5;
+    font-size:16px;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+
+}
+.cot-phai{
+    padding: 36px 32px;
+    color: #334115;
+    background-color: #FFFFFF;
+}
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f4f6f9;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+
+}
