@@ -34,3 +34,7 @@ CSS
 ## 7. Kết quả
 
 Hoàn thành trang web với bố cục, nội dung và các liên kết theo yêu cầu bài tập.
+
+## 8. Sinh viên thực hiện
+- Họ và tên: Vũ Thị Hương Giang
+- Mã sinh viên: 2551261018.
