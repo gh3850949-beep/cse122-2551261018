@@ -1,4 +1,8 @@
 /* CSS Grid va Responsive cho Thu vien anh Viet Nam */
+:root {
+  --primary-color: #1565c0;
+  --bg-color: #f5f7fa;
+}
 * {
   box-sizing: border-box;
 }
