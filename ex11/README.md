@@ -43,6 +43,12 @@ Trang web gồm 6 địa danh:
 ## 7. Kết luận
 Bài tập giúp thực hành sử dụng HTML5 và CSS3 để tạo một thư viện ảnh đơn giản, đồng thời làm quen với CSS Grid và thiết kế giao diện responsive.
 
-## 8. Sinh viên thực hiện
-Họ và tên: Vũ Thị Hương Giang
-Mã sinh viên: 2551261018
+## 8. Hình ảnh minh họa
+
+Dưới đây là giao diện trang web Thư viện ảnh Việt Nam sau khi chạy:
+
+![Giao diện Thư viện ảnh Việt Nam](images/demo.png)
+
+## 9. Sinh viên thực hiện
+- Họ và tên: Vũ Thị Hương Giang
+- Mã sinh viên: 2551261018
