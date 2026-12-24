@@ -1,0 +1,20 @@
+# Tệp hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Trình soạn thảo
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Nhật ký
+*.log
+npm-debug.log*
+
+# Biến môi trường và tệp nén tạm
+.env
+.env.*
+*.zip
