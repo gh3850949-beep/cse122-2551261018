@@ -1,3 +1,15 @@
+:root {
+  --bg: #ffffff;
+  --text: #222222;
+  --font: "Times New Roman", Times, system-ui, "Segoe UI", serif;
+  --accent: #c9a227;
+  --accent-dark: #e0b84a;
+  --border: #e07b00;
+  --border-dark: #f39c12;
+  --highlight: #c62828;
+  --highlight-dark: #ff6b6b;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -5,9 +17,9 @@
 body {
   margin: 0;
   padding: 40px 24px;
-  background-color: #ffffff;
-  color: #222222;
-  font-family: 'Times New Roman', Times, system-ui, 'Segoe UI', serif;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
 }
 
 .bai-viet {
