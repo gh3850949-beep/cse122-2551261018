@@ -1,0 +1,28 @@
+:root {
+  --bg: #fdf7ec;
+  --surface: #ffffff;
+  --text: #1f2933;
+  --muted: #5c6b78;
+  --accent: #c1651a;
+  --border: #e6dcc8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.trang {
+  max-width: 960px;
+  margin: 0 auto;
+}
