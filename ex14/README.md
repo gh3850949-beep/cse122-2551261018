@@ -6,7 +6,7 @@ Trang giới thiệu 6 kỳ quan thiên nhiên Việt Nam (Vịnh Hạ Long, Han
 
 ## Minh họa
 
-![Ảnh minh họa](images/page_illustration.png)
+![Ảnh minh họa](..images/page_illustration.png)
 
 ## Cài đặt
 
