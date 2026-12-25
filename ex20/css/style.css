@@ -159,7 +159,7 @@ main {
   transform: skewX(6deg);
 }
 .anh[data-effect='mask'] {
-  /* mask: increase contrast and darken to create mask effect */
+  /* Tăng tương phản và làm tối ảnh để tạo hiệu ứng mặt nạ */
   --fx-contrast: 1.8;
   --fx-brightness: 0.85;
 }
