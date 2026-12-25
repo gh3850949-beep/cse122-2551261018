@@ -1,67 +1,81 @@
-:root {
-  --bg: #fdf7ec;
-  --surface: #ffffff;
-  --text: #1f2933;
-  --muted: #5c6b78;
-  --accent: #c1651a;
-  --border: #e6dcc8;
+:root {
+  --bg: #fdf7ec;
+  --surface: #ffffff;
+  --text: #1f2933;
+  --muted: #5c6b78;
+  --accent: #c1651a;
+  --border: #e6dcc8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.trang {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Tiêu đề bài viết */
+header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid var(--accent);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.25;
+  color: var(--accent);
+}
+
+h1 span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* Bố cục hai cột cho nội dung và hộp phụ */
+.cot-bai {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 2rem;
+  align-items: start;
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+.noi-dung p {
+  margin: 0 0 1rem;
+  text-align: justify;
 }
 
-body {
-  margin: 0;
-  padding: 2rem 1rem;
-  background: var(--bg);
-  color: var(--text);
-  font-family: "Segoe UI", Roboto, Arial, sans-serif;
-  line-height: 1.7;
-}
-
-.trang {
-  max-width: 960px;
-  margin: 0 auto;
-}
-
-/* Tiêu đề bài viết */
-header {
-  margin-bottom: 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 3px solid var(--accent);
-}
-
-h1 {
-  margin: 0;
-  font-size: 2rem;
-  line-height: 1.25;
-  color: var(--accent);
-}
-
-h1 span {
-  display: block;
-  margin-top: 0.25rem;
-  font-size: 1rem;
-  font-weight: 400;
-  color: var(--muted);
+.noi-dung p:first-child {
+  font-size: 1.05rem;
 }
 
-/* Bố cục hai cột cho nội dung và hộp phụ */
-.cot-bai {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
-  gap: 2rem;
-  align-items: start;
+/* Ảnh minh họa */
+.anh {
+  grid-column: 1;
+  margin: 0 0 1.5rem;
 }
 
-.noi-dung p {
-  margin: 0 0 1rem;
-  text-align: justify;
-}
-
-.noi-dung p:first-child {
-  font-size: 1.05rem;
+.anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
 }
