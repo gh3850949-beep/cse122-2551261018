@@ -17,3 +17,22 @@ body {
   background-color: var(--page-bg);
   color: var(--text-color);
 }
+
+.sidebar {
+  width: 230px;
+  background-color: var(--sidebar-bg);
+}
+.sidebar .nav-link.active {
+  background-color: var(--blue);
+  color: var(--white);
+}
+
+.card,
+.list-group-item {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+.card-header.bg-white {
+  background-color: var(--card-bg);
+  font-size: 1rem;
+}
