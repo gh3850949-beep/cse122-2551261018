@@ -1,3 +1,4 @@
+/* Biến màu và font dùng chung */
 :root {
   --bg: #ffffff;
   --text: #222222;
@@ -14,6 +15,7 @@
   box-sizing: border-box;
 }
 
+/* Khung trang */
 body {
   margin: 0;
   padding: 40px 24px;
@@ -22,6 +24,7 @@ body {
   font-family: var(--font);
 }
 
+/* Bài viết chia hai cột */
 .bai-viet {
   display: grid;
   grid-template-columns: 300px 1fr;
@@ -31,6 +34,7 @@ body {
   margin: 0 auto;
 }
 
+/* Ảnh đồi cát */
 .bai-viet img {
   display: block;
   grid-row: 1 / span 2;
@@ -40,6 +44,7 @@ body {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
+/* Tiêu đề bài viết */
 h1 {
   margin: 0 0 16px;
   font-size: 28px;
@@ -49,12 +54,14 @@ h1 {
     2px 2px 4px rgba(0, 0, 0, 0.25);
 }
 
+/* Khung nội dung nét đứt */
 .noi-dung {
   padding: 20px;
   border: 2px dashed var(--border);
   border-radius: 8px;
 }
 
+/* Đoạn văn */
 .noi-dung p {
   margin: 0 0 12px;
   line-height: 1.8;
@@ -65,11 +72,13 @@ h1 {
   margin-bottom: 0;
 }
 
+/* Tên địa danh */
 .nhan-do {
   color: var(--highlight);
   font-weight: 700;
 }
 
+/* Màn hình nhỏ: chuyển về một cột */
 @media (max-width: 768px) {
   .bai-viet {
     grid-template-columns: 1fr;
@@ -80,6 +89,7 @@ h1 {
   }
 }
 
+/* Giao diện tối */
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
