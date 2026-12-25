@@ -61,6 +61,7 @@ ex12/
 ## 8.Thông tin sinh viên
 - Họ và tên: Vũ thị Hương Giang
 - Mã sinh viên: 2551261018.
+- link github : https://github.com/gh3850949-beep/cse122-2551261018
 
 ## 9. Kết luận
 
