@@ -1,3 +1,5 @@
+
+// Xử lý logic đồng hồ điện tử và cập nhật lời chào theo giờ hiện tại
 const gioChuc = document.getElementById('gio-chuc');
 const gioDonVi = document.getElementById('gio-donvi');
 const phutChuc = document.getElementById('phut-chuc');
