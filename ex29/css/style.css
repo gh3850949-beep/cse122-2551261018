@@ -25,3 +25,27 @@ body {
   color: var(--text);
   border-color: var(--border);
 }
+
+.card h1 {
+  color: var(--text);
+}
+
+.table > :not(caption) > * > * {
+  background-color: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+  box-shadow: none;
+  white-space: nowrap;
+}
+
+.table > thead > tr > th {
+  background-color: var(--header-bg);
+  color: var(--header-text);
+}
+
+.table-striped > tbody > tr:nth-child(odd) > * {
+  background-color: var(--stripe);
+}
+.table-hover > tbody > tr:hover > * {
+  background-color: var(--hover);
+}
