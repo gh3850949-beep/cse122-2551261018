@@ -89,6 +89,21 @@ h1 {
   }
 }
 
+/* Màn hình rất nhỏ: giảm khoảng đệm và cỡ chữ */
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .noi-dung {
+    padding: 14px;
+  }
+}
+
 /* Giao diện tối */
 @media (prefers-color-scheme: dark) {
   :root {
