@@ -58,3 +58,17 @@ body {
   align-items: start;
 }
 
+/* ===== Thẻ của từng gói ===== */
+.plan {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px 24px 26px;
+  background: var(--trang);
+  border: 1px solid var(--vien);
+  border-radius: var(--bo-goc);
+  box-shadow: var(--bong);
+  transition: transform var(--chuyen), box-shadow var(--chuyen),
+    border-color var(--chuyen);
+}
+
