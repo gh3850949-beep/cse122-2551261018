@@ -50,3 +50,11 @@ body {
   color: var(--chu-nhat);
 }
 
+/* ===== Lưới ba cột cho các gói ===== */
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
