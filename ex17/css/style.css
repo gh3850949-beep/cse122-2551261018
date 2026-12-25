@@ -159,6 +159,8 @@ button:focus-visible {
     --text-secondary: #a8a29e;
     --bg-input: #1c1917;
     --border-input: #57534e;
+    --red: #f87171;
+    --green: #4ade80;
     --bg-red: #450a0a;
     --bg-green: #052e16;
   }
