@@ -1,4 +1,4 @@
-/*Khai báo biến màu sắc bố cục giao diện*/
+/* Khai báo biến màu sắc bố cục giao diện */
 
 :root {
   --purple: #6d28d9;
@@ -21,6 +21,7 @@
   --shadow: rgba(0, 0, 0, 0.1);
 }
 
+/* Đặt lại khoảng cách mặc định */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -208,6 +209,7 @@ li.done .ten-viec {
   clip: rect(0 0 0 0);
 }
 
+/* Màn hình nhỏ */
 @media (max-width: 640px) {
   main {
     padding: 16px 12px;
@@ -229,6 +231,7 @@ li.done .ten-viec {
   }
 }
 
+/* Giao diện tối theo cài đặt hệ điều hành */
 @media (prefers-color-scheme: dark) {
   :root {
     --bg-page: #0f0a1f;
