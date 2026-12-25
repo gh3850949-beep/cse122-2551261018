@@ -245,6 +245,7 @@ li.done .ten-viec {
 
     --bg-delete: #4a1d1d;
     --text-delete: #fca5a5;
+    --border-error: #f87171;
 
     --shadow: rgba(0, 0, 0, 0.5);
   }
