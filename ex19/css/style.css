@@ -129,4 +129,8 @@ h1 {
   .nhan-do {
     color: var(--highlight-dark);
   }
+
+  .bai-viet img {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  }
 }
