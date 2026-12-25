@@ -1,0 +1,26 @@
+:root {
+  color-scheme: light dark;
+  --page-bg: #f6f8fa;
+  --surface: #ffffff;
+  --text: #212529;
+  --border: #ced4da;
+  --primary: #0069c7;
+  --accent: #0a84ff;
+  --on-accent: #ffffff;
+  --indicator: #ffffff;
+}
+
+body.bg-1 {
+  background-color: var(--page-bg);
+  color: var(--text);
+}
+
+.container.page {
+  max-width: 900px;
+}
+h1.fg-primary {
+  color: var(--primary);
+}
+#trinh {
+  --bs-carousel-indicator-bg: var(--indicator);
+}
