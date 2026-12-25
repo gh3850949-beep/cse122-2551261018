@@ -14,9 +14,9 @@ cacNut.forEach((nut) => {
   nut.addEventListener('click', () => {
     thayDoiHieuUng(nut);
 
-    const thongBao = document.querySelector('p.sr-only');
+    const thongBao = document.getElementById('hieu-ung-hien-tai');
     if (thongBao) {
-      thongBao.textContent = 'Hiệu ứng: ' + nut.textContent;
+      thongBao.textContent = 'Hiệu ứng hiện tại: ' + nut.textContent.trim();
     }
   });
 });
