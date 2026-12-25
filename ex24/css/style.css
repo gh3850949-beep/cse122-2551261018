@@ -1,0 +1,28 @@
+/* ===== Biến màu và thiết lập chung ===== */
+:root {
+  --xanh: #2563eb;
+  --xanh-dam: #1e3a8a;
+  --tim: #7c3aed;
+  --chu-dam: #1f2937;
+  --chu-nhat: #6b7280;
+  --vien: #e5e7eb;
+  --nen: #f8fafc;
+  --trang: #ffffff;
+  --bong: 0 4px 14px rgb(15 23 42 / 8%);
+  --bong-noi: 0 18px 40px rgb(30 58 138 / 22%);
+  --bo-goc: 16px;
+  --chuyen: 240ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--chu-dam);
+  background: var(--nen);
+  line-height: 1.6;
+}
+
