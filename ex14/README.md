@@ -34,5 +34,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `js/script.js`: dữ liệu và mã tạo các thẻ kỳ quan trong DOM.
 - `images/`: hình ảnh của 6 kỳ quan thiên nhiên.
 
-
+## Sinh viên:
+- Họ và tên: Vũ Thị Hương Giang
+- Mã sinh viên: 2551261018
 
