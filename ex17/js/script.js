@@ -131,10 +131,9 @@
         form.reset();
         cacTruong.forEach(({ input }) => datTrungTinh(input));
         daGui = false;
-        daCham.hoten = false;
-        daCham.email = false;
-        daCham.matkhau = false;
-        daCham.xacnhan = false;
+        Object.keys(daCham).forEach((khoa) => {
+            daCham[khoa] = false;
+        });
     }
 
     form.addEventListener("submit", (e) => {
