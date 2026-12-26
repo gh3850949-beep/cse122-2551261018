@@ -42,6 +42,19 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `css/style.css`: giao diện, bố cục trang và định dạng văn bản.
 - `images/muine.jpg`: hình ảnh minh họa đồi cát Mũi Né.
 
+## Cấu trúc thư mục
+
+```
+ex19/
+├── index.html
+├── css/
+│   └── style.css
+├── images/
+│   ├── muine.jpg
+│   └── page_illustration.png
+└── README.md
+```
+
 ## Nguồn ảnh
 
 - `muine.jpg`: [kkday.com](https://www.kkday.com/vi/blog/wp-content/uploads/0sm6ao7xebt1693753714201.jpg)
