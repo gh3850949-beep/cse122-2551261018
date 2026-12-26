@@ -92,3 +92,9 @@ main {
 .o-anh:hover .lop-phu {
   opacity: 1;
 }
+
+@media (max-width: 720px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
