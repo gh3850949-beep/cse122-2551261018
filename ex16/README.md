@@ -36,5 +36,6 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `css/style.css`: giao diện, bố cục và trạng thái công việc.
 - `js/script.js`: xử lý thêm, đánh dấu hoàn thành, xóa và cập nhật số lượng công việc.
 
-
-
+## Tác giả:
+- Họ và tên : Vũ Thị Hương Giang
+- TK Github: https://github.com/gh3850949-beep/cse122-2551261018
