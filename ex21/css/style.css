@@ -98,8 +98,19 @@ img {
   border-bottom: 1px solid var(--color-menu-divider);
 }
 
-.menu-doc__list a:hover {
+a {
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.menu-doc__list a:hover,
+.menu-doc__list a:focus-visible {
   background-color: var(--color-menu-hover);
+}
+
+.menu-doc__list a:focus-visible,
+.hop-vang__list a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
 }
 
 .main {
