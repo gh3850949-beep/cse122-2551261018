@@ -68,6 +68,11 @@ body.toi .cong-gat {
     background: var(--nhan);
 }
 
+.cong-gat:focus-visible {
+    outline: 3px solid var(--nhan);
+    outline-offset: 3px;
+}
+
 body.toi .cong-gat::after {
     transform: translateX(32px);
 }
