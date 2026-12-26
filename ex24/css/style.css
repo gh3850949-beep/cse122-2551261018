@@ -72,3 +72,15 @@ body {
     border-color var(--chuyen);
 }
 
+/* ===== Nhãn nhỏ trên đầu mỗi gói ===== */
+.badge {
+  align-self: flex-start;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: var(--xanh-dam);
+  background: #dbeafe;
+  border-radius: 999px;
+}
+
