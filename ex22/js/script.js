@@ -9,12 +9,22 @@ function apDungGiaoDien(laToi) {
         : "Đây là giao diện ở chế độ SÁNG (đang bật).";
 }
 
-const daLuu = localStorage.getItem("giaoDien");
+let daLuu = null;
+try {
+    daLuu = localStorage.getItem("giaoDien");
+} catch (loi) {
+    // Trình duyệt chặn lưu trữ thì dùng giao diện mặc định.
+    daLuu = null;
+}
 const maySuDungToi = window.matchMedia("(prefers-color-scheme: dark)").matches;
 apDungGiaoDien(daLuu ? daLuu === "toi" : maySuDungToi);
 
 nutGat.addEventListener("click", function () {
     const laToi = !document.body.classList.contains("toi");
     apDungGiaoDien(laToi);
-    localStorage.setItem("giaoDien", laToi ? "toi" : "sang");
+    try {
+        localStorage.setItem("giaoDien", laToi ? "toi" : "sang");
+    } catch (loi) {
+        // Không lưu được thì bỏ qua.
+    }
 });
