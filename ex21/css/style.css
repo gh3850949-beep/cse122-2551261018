@@ -192,6 +192,11 @@ a {
       'qc';
   }
 
+  .banner {
+    justify-content: center;
+    text-align: center;
+  }
+
   .banner__title {
     font-size: 1.15rem;
   }
