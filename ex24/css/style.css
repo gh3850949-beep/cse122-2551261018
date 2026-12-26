@@ -180,3 +180,22 @@ body {
   color: var(--trang);
 }
 
+/* ===== Hiệu ứng khi rê chuột lên thẻ ===== */
+.plan:hover {
+  transform: translateY(-6px);
+  border-color: #c7d2fe;
+  box-shadow: var(--bong-noi);
+}
+
+.plan.hot:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.plan:hover .badge {
+  transform: translateY(-1px);
+}
+
+.badge {
+  transition: transform var(--chuyen), background var(--chuyen);
+}
+
