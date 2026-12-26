@@ -15,3 +15,52 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body class="bg-1">
+    <header>
+      <nav class="navbar lg:navbar-expand bg-primary" data-bs-theme="dark">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="#">CSE.TLU Travel</a>
+
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-label="Mở menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <dialog
+            class="drawer drawer-end"
+            id="menu"
+            aria-labelledby="menuTitle"
+          >
+            <div class="drawer-header">
+              <h5 class="drawer-title" id="menuTitle">Menu</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="drawer"
+                aria-label="Đóng"
+              ></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="nav navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Trang chủ</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#destinations">Điểm đến</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#contact">Liên hệ</a>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+    </header>
