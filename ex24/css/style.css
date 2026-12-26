@@ -199,3 +199,14 @@ body {
   transition: transform var(--chuyen), background var(--chuyen);
 }
 
+/* ===== Màn hình vừa: hai cột ===== */
+@media (max-width: 900px) {
+  .plans {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .plan.hot {
+    grid-column: 1 / -1;
+  }
+}
+
