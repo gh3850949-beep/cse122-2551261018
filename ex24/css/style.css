@@ -84,3 +84,27 @@ body {
   border-radius: 999px;
 }
 
+/* ===== Tên gói và giá ===== */
+.plan-name {
+  margin: 0;
+  font-size: 20px;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin: 0;
+  color: var(--xanh-dam);
+}
+
+.price strong {
+  font-size: 38px;
+  line-height: 1;
+}
+
+.price span {
+  font-size: 14px;
+  color: var(--chu-nhat);
+}
+
