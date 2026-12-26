@@ -132,3 +132,26 @@ body {
   font-weight: 700;
 }
 
+/* ===== Nút hành động ===== */
+.btn {
+  display: block;
+  margin-top: auto;
+  padding: 12px 18px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--xanh-dam);
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  transition: background var(--chuyen), color var(--chuyen),
+    border-color var(--chuyen);
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background: var(--xanh);
+  border-color: var(--xanh);
+  color: var(--trang);
+}
+
