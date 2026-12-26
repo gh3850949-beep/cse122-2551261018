@@ -42,5 +42,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `css/style.css`: giao diện, bố cục lưới bàn phím và kiểu dáng nút bấm.
 - `js/script.js`: xử lý nhập liệu, phép tính và hiển thị kết quả.
 
-
+## Tác giả 
+- Họ và tên : Vũ Thị Hương Giang
+- TK Github: https://github.com/gh3850949-beep/cse122-2551261018
 
