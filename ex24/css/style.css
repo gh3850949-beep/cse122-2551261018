@@ -108,3 +108,27 @@ body {
   color: var(--chu-nhat);
 }
 
+/* ===== Danh sách quyền lợi ===== */
+.features {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  color: var(--chu-nhat);
+}
+
+.features li {
+  position: relative;
+  padding-left: 24px;
+  font-size: 15px;
+}
+
+.features li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  color: var(--xanh);
+  font-weight: 700;
+}
+
