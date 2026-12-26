@@ -36,3 +36,25 @@ body {
 main {
   padding: 24px 20px 40px;
 }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.o-anh {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #0f172a;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+}
+
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: 220px;
+}
