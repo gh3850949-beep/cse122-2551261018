@@ -3,7 +3,7 @@ const ghiChu = document.getElementById("ghiChu");
 
 function apDungGiaoDien(laToi) {
     document.body.classList.toggle("toi", laToi);
-    nutGat.setAttribute("aria-checked", laToi);
+    nutGat.setAttribute("aria-checked", laToi ? "true" : "false");
     ghiChu.textContent = laToi
         ? "Đây là giao diện ở chế độ TỐI (đang bật)."
         : "Đây là giao diện ở chế độ SÁNG (đang bật).";
