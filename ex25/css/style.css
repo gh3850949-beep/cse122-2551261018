@@ -6,3 +6,12 @@
   --footer-background: #000000;
   --footer-text: #ffffff;
 }
+
+body {
+  background-color: var(--page-background);
+  color: var(--text-color);
+}
+
+.navbar {
+  background-color: var(--primary-color);
+}
