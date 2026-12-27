@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Biểu mẫu đăng ký tài khoản có kiểm tra dữ liệu bằng JavaScript cho họ tên, email và mật khẩu."
+    />
     <title>Đăng ký tài khoản</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
@@ -22,6 +26,7 @@
             name="hoten"
             required
             minlength="2"
+            maxlength="100"
             autocomplete="name"
             aria-required="true"
             aria-describedby="tb-hoten"
@@ -36,7 +41,10 @@
             id="email"
             name="email"
             required
+            maxlength="254"
             autocomplete="email"
+            spellcheck="false"
+            autocapitalize="off"
             aria-required="true"
             aria-describedby="tb-email"
           />

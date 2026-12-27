@@ -14,6 +14,7 @@
         { id: 3, ten: "Quay video OBS nộp bài", done: false },
     ];
 
+    // Đọc danh sách đã lưu, trả về null nếu dữ liệu hỏng.
     function docDuLieu() {
         try {
             const tho = localStorage.getItem(KHOA_LUU);
@@ -31,6 +32,7 @@
         }
     }
 
+    // Ghi danh sách hiện tại vào localStorage.
     function luuDuLieu() {
         try {
             localStorage.setItem(KHOA_LUU, JSON.stringify(congViec));
@@ -67,12 +69,14 @@
         return li;
     };
 
+    // Cập nhật dòng thống kê và thông báo danh sách rỗng.
     function capNhatGiaoDien() {
         const conLai = congViec.filter((v) => !v.done).length;
         chanTrang.textContent = "Còn " + conLai + " việc chưa hoàn thành";
         if (thongBaoRong) thongBaoRong.hidden = congViec.length > 0;
     }
 
+    // Vẽ lại toàn bộ danh sách từ mảng congViec.
     function render() {
         const frag = document.createDocumentFragment();
         congViec.forEach((viec) => frag.appendChild(taoPhanTu(viec)));
@@ -113,6 +117,7 @@
         if (oNhap.value.trim() !== "") datTrangThaiLoi(false);
     });
 
+    // Đổi trạng thái hoàn thành của một việc.
     function doiTrangThai(li) {
         const viec = timViec(Number(li.dataset.id));
         if (!viec) return;
@@ -124,6 +129,7 @@
         capNhatGiaoDien();
     }
 
+    // Xoá một việc và chuyển focus sang mục kế bên.
     function xoaViec(li) {
         const id = Number(li.dataset.id);
         const dangFocus = li.contains(document.activeElement);

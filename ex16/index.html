@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Danh sách việc cần làm bằng HTML, CSS và JavaScript: thêm, đánh dấu hoàn thành và xoá công việc."
+    />
     <title>Danh sách việc cần làm</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
@@ -25,13 +29,14 @@
               id="o-nhap"
               placeholder="Nhập việc cần làm..."
               autocomplete="off"
+              maxlength="100"
             />
             <button type="submit">Thêm</button>
           </form>
         </section>
 
         <section class="khu-danh-sach">
-          <ul id="danh-sach"></ul>
+          <ul id="danh-sach" aria-label="Danh sách việc cần làm"></ul>
           <p class="rong" id="danh-sach-rong" hidden>
             Chưa có việc nào. Hãy thêm việc mới ở trên.
           </p>

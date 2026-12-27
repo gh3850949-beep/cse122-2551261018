@@ -48,6 +48,7 @@
         return "";
     }
 
+    // Xoá lỗi, xoá trạng thái hợp lệ và xoá thông báo của một ô.
     function datTrungTinh(input) {
         const tb = document.getElementById("tb-" + input.id);
         input.classList.remove("loi", "ok");
@@ -58,6 +59,7 @@
         }
     }
 
+    // Chạy hàm kiểm tra rồi hiện lỗi hoặc trạng thái hợp lệ.
     function hienThiKetQua(input, hamKiemTra) {
         const tb = document.getElementById("tb-" + input.id);
         if (!tb) return false;
@@ -81,12 +83,14 @@
         return true;
     }
 
+    // Ẩn dòng thông báo đăng ký thành công.
     function anThongBao() {
         if (!thongBao) return;
         thongBao.hidden = true;
         thongBao.textContent = "";
     }
 
+    // Chỉ báo lỗi khi ô đã được chạm vào hoặc biểu mẫu đã gửi.
     function xuLyNhap(input, hamKiemTra) {
         anThongBao();
         if (daGui || daCham[input.id]) {
@@ -122,14 +126,14 @@
         });
     });
 
+    // Xoá dữ liệu và mọi trạng thái sau khi đăng ký thành công.
     function datLaiForm() {
         form.reset();
         cacTruong.forEach(({ input }) => datTrungTinh(input));
         daGui = false;
-        daCham.hoten = false;
-        daCham.email = false;
-        daCham.matkhau = false;
-        daCham.xacnhan = false;
+        Object.keys(daCham).forEach((khoa) => {
+            daCham[khoa] = false;
+        });
     }
 
     form.addEventListener("submit", (e) => {

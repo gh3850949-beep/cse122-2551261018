@@ -1,4 +1,4 @@
-/*Bố cục màu sắc giao diện*/
+/* Khai báo biến màu sắc cho giao diện */
 :root {
   --bg-page: #fff7ed;
   --bg-card: #ffffff;
@@ -14,6 +14,7 @@
   --bg-green: #f0fdf4;
 }
 
+/* Đặt lại khoảng cách mặc định */
 * {
   box-sizing: border-box;
 }
@@ -54,6 +55,7 @@ header p {
   margin-bottom: 14px;
 }
 
+/* Nhãn và ô nhập của từng trường */
 label {
   display: block;
   margin-bottom: 6px;
@@ -87,6 +89,7 @@ input.ok {
   background: var(--bg-input);
 }
 
+/* Thông báo lỗi và thông báo hợp lệ */
 .tb {
   min-height: 20px;
   margin-top: 4px;
@@ -137,6 +140,7 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+/* Màn hình nhỏ */
 @media (max-width: 600px) {
   body {
     padding: 12px;
@@ -150,6 +154,7 @@ button:focus-visible {
   }
 }
 
+/* Giao diện tối theo cài đặt hệ điều hành */
 @media (prefers-color-scheme: dark) {
   :root {
     --bg-page: #1c1917;
@@ -159,6 +164,8 @@ button:focus-visible {
     --text-secondary: #a8a29e;
     --bg-input: #1c1917;
     --border-input: #57534e;
+    --red: #f87171;
+    --green: #4ade80;
     --bg-red: #450a0a;
     --bg-green: #052e16;
   }
