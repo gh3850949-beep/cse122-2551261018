@@ -245,3 +245,24 @@ body {
   }
 }
 
+/* ===== Khi in trang ===== */
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .pricing {
+    max-width: none;
+    padding: 0;
+  }
+
+  .plan {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .btn {
+    display: none;
+  }
+}
+
