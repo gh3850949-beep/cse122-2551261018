@@ -219,3 +219,30 @@ a {
     color-scheme: dark;
   }
 }
+
+@media print {
+  body {
+    background-color: #ffffff;
+  }
+
+  .menu-doc,
+  .quang-cao {
+    display: none;
+  }
+
+  .khung-4-vung {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'banner'
+      'main';
+  }
+
+  .banner {
+    color: #000000;
+    background: none;
+  }
+
+  .khung-nd {
+    box-shadow: none;
+  }
+}
