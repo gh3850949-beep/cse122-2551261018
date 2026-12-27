@@ -36,6 +36,11 @@ ex24/
 
 Không cần cài thêm thư viện. Mở `index.html` bằng trình duyệt, hoặc dùng extension **Live Server** trong Visual Studio Code để trang tự tải lại khi sửa.
 
+## Tác giả
+
+- **Mã sinh viên:** `2551261018`
+- **GitHub:** `https://github.com/gh3850949-beep/cse122-2551261018`
+
 ## Ghi chú
 
 - Hiệu ứng chỉ chạy khi rê chuột, nên trên điện thoại thẻ không nâng lên. Nội dung vẫn đọc đủ.
