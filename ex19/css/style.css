@@ -134,3 +134,15 @@ h1 {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
   }
 }
+
+/* Khi in: bỏ bố cục hai cột và bóng đổ */
+@media print {
+  .bai-viet {
+    display: block;
+  }
+
+  .bai-viet img {
+    max-width: 320px;
+    box-shadow: none;
+  }
+}
