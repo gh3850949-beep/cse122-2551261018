@@ -4,6 +4,10 @@
 
 Trang giới thiệu các điểm du lịch Việt Nam (CSE.TLU Travel) sử dụng Bootstrap Navbar, Drawer menu và hệ thống lưới Grid 12 cột.
 
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.png)
+
 ## Kỹ thuật đã dùng
 
 - **HTML5 ngữ nghĩa**: Sử dụng `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<dialog>`.
