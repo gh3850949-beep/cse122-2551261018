@@ -1,262 +1,728 @@
-<<<<<<< HEAD
 :root {
-  --color-bg: #ffffff;
-  --color-text: #222222;
-  --color-primary: #e65100;
-  --color-green: #2e7d32;
-  --color-green-bg: #f4fbf4;
-  --radius: 8px;
-  --gap: 24px;
+
+
+
+
+
+
+  --bg: #fdf7ec;
+
+
+
+
+
+
+  --surface: #ffffff;
+
+
+
+
+
+
+  --text: #1f2933;
+
+
+
+
+
+
+  --muted: #5c6b78;
+
+
+
+
+
+
+  --accent: #c1651a;
+
+
+
+
+
+
+  --border: #e6dcc8;
+
+
+
+
+
+
 }
 
-* {
+
+
+
+
+
+
+
+
+
+
+
+
+*,
+
+
+
+
+
+
+*::before,
+
+
+
+
+
+
+*::after {
+
+
+
+
+
+
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
 
 body {
-  font-family: 'Times New Roman', Times, system-ui, 'Segoe UI', serif;
+
+
+
+
+
+
+  margin: 0;
+
+
+
+
+
+
+  padding: 2rem 1rem;
+
+
+
+
+
+
+  background: var(--bg);
+
+
+
+
+
+
+  color: var(--text);
+
+
+
+
+
+
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+
+
+
+
+
+
   line-height: 1.7;
-  background: var(--color-bg);
-  color: var(--color-text);
+
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
 
 .trang {
-  max-width: 900px;
+
+
+
+
+
+
+  max-width: 960px;
+
+
+
+
+
+
   margin: 0 auto;
-  padding: 24px;
+
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Tiêu đề bài viết */
+
+
+
+
+
+
+header {
+
+
+
+
+
+
+  margin-bottom: 1.5rem;
+
+
+
+
+
+
+  padding-bottom: 1rem;
+
+
+
+
+
+
+  border-bottom: 3px solid var(--accent);
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
 
 h1 {
-  font-size: 30px;
-  font-weight: 700;
-  color: var(--color-primary);
-  line-height: 1.2;
-  margin-bottom: 16px;
+
+
+
+
+
+
+  margin: 0;
+
+
+
+
+
+
+  font-size: 2rem;
+
+
+
+
+
+
+  line-height: 1.25;
+
+
+
+
+
+
+  color: var(--accent);
+
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
 
 h1 span {
+
+
+
+
+
+
   display: block;
-  font-size: 0.6em;
+
+
+
+
+
+
+  margin-top: 0.25rem;
+
+
+
+
+
+
+  font-size: 1rem;
+
+
+
+
+
+
   font-weight: 400;
+
+
+
+
+
+
+  color: var(--muted);
+
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
+/* Bố cục hai cột cho nội dung và hộp phụ */
+
+
+
+
 
 .cot-bai {
+
+
+
+
+
   display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: var(--gap);
+
+
+
+
+
+  grid-template-columns: minmax(0, 1fr) 300px;
+
+
+
+
+
+  gap: 2rem;
+
+
+
+
+
   align-items: start;
+
+
+
+
+
 }
 
-.cot-bai p + p {
-  margin-top: 16px;
+
+
+
+
+
+
+
+
+
+
+.noi-dung p {
+
+
+
+
+
+  margin: 0 0 1rem;
+
+
+
+
+
+  text-align: justify;
+
+
+
+
+
 }
 
-.cot-bai p:first-of-type::first-letter {
-  float: left;
-  font-size: 3em;
-  font-weight: 700;
-  line-height: 1;
-  padding-right: 8px;
-  color: var(--color-primary);
+
+
+
+
+
+
+
+
+
+
+.noi-dung p:first-child {
+
+
+
+
+
+  font-size: 1.05rem;
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+/* Ảnh minh họa */
+
+
+
+
+.anh {
+
+
+
+
+  grid-column: 1;
+
+
+
+
+  margin: 0 0 1.5rem;
+
+
+
+
+}
+
+
+
+
+
+
+
+
 
 .anh img {
+
+
+
+
   display: block;
+
+
+
+
   width: 100%;
+
+
+
+
   height: auto;
-  border-radius: var(--radius);
+
+
+
+
+  border-radius: 8px;
+
+
+
+
+  border: 1px solid var(--border);
+
+
+
+
 }
+
+
+
+
+
+
+
+
+/* Hộp phụ liệt kê món ăn miền Nam */
+
+
 
 .hop-phu {
-  grid-column: 1 / -1;
-  border: 2px solid var(--color-green);
-  background: var(--color-green-bg);
-  border-radius: var(--radius);
-  padding: 16px 20px;
-  margin-top: 20px;
+
+
+
+  grid-column: 2;
+
+
+
+  grid-row: 1 / span 2;
+
+
+
+  padding: 1rem 1.25rem;
+
+
+
+  background: var(--surface);
+
+
+
+  border: 1px solid var(--border);
+
+
+
+  border-radius: 8px;
+
+
+
 }
+
+
+
+
+
+
 
 .hop-phu h2 {
+
+
+
+  margin: 0 0 0.75rem;
+
+
+
   font-size: 1.1rem;
-  font-style: italic;
-  color: var(--color-green);
-  margin-bottom: 8px;
+
+
+
+  color: var(--accent);
+
+
+
 }
+
+
+
+
+
+
 
 .hop-phu ul {
-  columns: 2;
-  column-gap: 32px;
-  padding-left: 20px;
+
+
+
+  margin: 0;
+
+
+
+  padding-left: 1.1rem;
+
+
+
 }
+
+
+
+
+
+
 
 .hop-phu li {
-  break-inside: avoid;
+
+
+
+  margin-bottom: 0.4rem;
+
+
+
 }
 
-@media (max-width: 700px) {
+
+
+
+
+
+
+.hop-phu li::marker {
+
+
+
+  color: var(--accent);
+
+
+
+}
+
+
+
+
+
+
+/* Màn hình nhỏ: chuyển về một cột */
+
+
+@media (max-width: 720px) {
+
+
+  body {
+
+
+    padding: 1.25rem 0.875rem;
+
+
+  }
+
+
+
+
+
+  h1 {
+
+
+    font-size: 1.5rem;
+
+
+  }
+
+
+
+
+
   .cot-bai {
+
+
     grid-template-columns: 1fr;
+
+
+    gap: 1.25rem;
+
+
   }
 
-  .hop-phu ul {
-    columns: 1;
+
+
+
+
+  .hop-phu,
+
+
+  .anh {
+
+
+    grid-column: 1;
+
+
+    grid-row: auto;
+
+
   }
+
+
 }
+
+
+
+
+/* Giao diện tối */
 
 @media (prefers-color-scheme: dark) {
+
   :root {
-    --color-bg: #1a1714;
-    --color-text: #e8e3dc;
-    --color-primary: #ff8a3d;
-    --color-green: #66bb6a;
-    --color-green-bg: #16241a;
+
+    --bg: #171a1f;
+
+    --surface: #1f242b;
+
+    --text: #e6e9ee;
+
+    --muted: #a3adb9;
+
+    --accent: #f0a860;
+
+    --border: #333b45;
+
   }
+
 }
-=======
-:root {
-  --bg: #fdf7ec;
-  --surface: #ffffff;
-  --text: #1f2933;
-  --muted: #5c6b78;
-  --accent: #c1651a;
-  --border: #e6dcc8;
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  padding: 2rem 1rem;
-  background: var(--bg);
-  color: var(--text);
-  font-family: "Segoe UI", Roboto, Arial, sans-serif;
-  line-height: 1.7;
-}
-
-.trang {
-  max-width: 960px;
-  margin: 0 auto;
-}
-
-/* Tiêu đề bài viết */
-header {
-  margin-bottom: 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 3px solid var(--accent);
-}
-
-h1 {
-  margin: 0;
-  font-size: 2rem;
-  line-height: 1.25;
-  color: var(--accent);
-}
-
-h1 span {
-  display: block;
-  margin-top: 0.25rem;
-  font-size: 1rem;
-  font-weight: 400;
-  color: var(--muted);
-}
-
-/* Bố cục hai cột cho nội dung và hộp phụ */
-.cot-bai {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
-  gap: 2rem;
-  align-items: start;
-}
-
-.noi-dung p {
-  margin: 0 0 1rem;
-  text-align: justify;
-}
-
-.noi-dung p:first-child {
-  font-size: 1.05rem;
-}
-
-/* Ảnh minh họa */
-.anh {
-  grid-column: 1;
-  margin: 0 0 1.5rem;
-}
-
-.anh img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-}
-
-/* Hộp phụ liệt kê món ăn miền Nam */
-.hop-phu {
-  grid-column: 2;
-  grid-row: 1 / span 2;
-  padding: 1rem 1.25rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-}
-
-.hop-phu h2 {
-  margin: 0 0 0.75rem;
-  font-size: 1.1rem;
-  color: var(--accent);
-}
-
-.hop-phu ul {
-  margin: 0;
-  padding-left: 1.1rem;
-}
-
-.hop-phu li {
-  margin-bottom: 0.4rem;
-}
-
-.hop-phu li::marker {
-  color: var(--accent);
-}
-
-/* Màn hình nhỏ: chuyển về một cột */
-@media (max-width: 720px) {
-  body {
-    padding: 1.25rem 0.875rem;
-  }
-
-  h1 {
-    font-size: 1.5rem;
-  }
-
-  .cot-bai {
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-  }
-
-  .hop-phu,
-  .anh {
-    grid-column: 1;
-    grid-row: auto;
-  }
-}
-
-/* Giao diện tối */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #171a1f;
-    --surface: #1f242b;
-    --text: #e6e9ee;
-    --muted: #a3adb9;
-    --accent: #f0a860;
-    --border: #333b45;
-  }
-}
->>>>>>> 2af571d0deca1f786e9d1f2dc413f226935d1e2c
+
