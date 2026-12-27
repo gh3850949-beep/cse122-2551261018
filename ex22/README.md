@@ -58,3 +58,9 @@ ex22/
 
 - **Mã sinh viên:** `2551261018`
 - **GitHub:** `https://github.com/gh3850949-beep/cse122-2551261018`
+
+## Ghi chú
+
+- Lựa chọn chế độ được lưu trong `localStorage` với khóa `giaoDien`.
+- Lần đầu mở trang, giao diện theo cài đặt của hệ điều hành (`prefers-color-scheme`).
+- Nếu trình duyệt chặn `localStorage`, trang vẫn chuyển chế độ bình thường nhưng không ghi nhớ lựa chọn.
