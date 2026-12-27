@@ -266,3 +266,10 @@ body {
   }
 }
 
+/* ===== Mục lục ghi chú =====
+   1. Biến màu dùng chung ở :root.
+   2. Điểm ngắt: 900px chuyển hai cột, 600px chuyển một cột.
+   3. Gói .hot luôn đứng riêng một hàng ở màn hình vừa.
+   4. Hiệu ứng tắt khi người dùng bật giảm chuyển động.
+*/
+
