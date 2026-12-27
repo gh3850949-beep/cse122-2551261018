@@ -1,3 +1,4 @@
+/* ===== Bảng màu dùng chung ===== */
 :root {
   --xanh-dam: #14532d;
   --mau-chu: #1f2937;
@@ -37,6 +38,7 @@ main {
   padding: 24px 20px 40px;
 }
 
+/* ===== Lưới thư viện ảnh ===== */
 .gallery {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -62,10 +64,11 @@ main {
   transition: transform 0.35s ease;
 }
 
+/* Phóng to ảnh khi rê chuột */
 .o-anh:hover img {
   transform: scale(1.08);
 }
-
+/* ===== Lớp phủ chú thích ===== */
 .lop-phu {
   position: absolute;
   inset: 0;
@@ -93,6 +96,7 @@ main {
   opacity: 1;
 }
 
+/* ===== Giao diện theo kích thước màn hình ===== */
 @media (max-width: 720px) {
   .gallery {
     grid-template-columns: repeat(2, 1fr);
@@ -110,6 +114,7 @@ main {
   }
 }
 
+/* Giảm chuyển động khi người dùng yêu cầu */
 @media (prefers-reduced-motion: reduce) {
   .o-anh img,
   .lop-phu {
@@ -125,6 +130,7 @@ main {
   }
 }
 
+/* ===== Kiểu khi in ===== */
 @media print {
   .page-header {
     background: none;
