@@ -4,6 +4,10 @@
 
 Trang thư viện ảnh danh thắng Việt Nam. Khi rê chuột lên một ảnh, ảnh phóng to nhẹ và hiện lớp phủ có tên cùng mô tả địa danh.
 
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.png)
+
 ## Kỹ thuật đã dùng
 
 - **CSS Grid**: Lưới ba cột cho thư viện ảnh, tự đổi thành hai cột và một cột trên màn hình nhỏ.
@@ -25,7 +29,8 @@ ex23/
 │   ├── 3-thac-ban-gioc.jpg
 │   ├── 4-fansipan.jpg
 │   ├── 5-mekong.jpg
-│   └── 6-phong-nha.jpg
+│   ├── 6-phong-nha.jpg
+│   └── page_illustration.png
 ├── index.html
 └── README.md
 ```
@@ -37,4 +42,5 @@ Không cần cài thêm thư viện. Mở `index.html` bằng trình duyệt, ho
 ## Ghi chú
 
 - Hiệu ứng chỉ chạy khi rê chuột, nên trên điện thoại lớp phủ không hiện. Cần đọc chú thích thì in trang hoặc xem trên máy tính.
-- Ảnh trong `images/` lấy từ bài tập 14 của cùng repository.
+- 6 ảnh danh thắng trong `images/` lấy từ bài tập 14 của cùng repository.
+- `page_illustration.png` là ảnh chụp màn hình của chính trang này.
