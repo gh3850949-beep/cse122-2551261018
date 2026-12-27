@@ -1,3 +1,4 @@
+/* Bảng màu chế độ SÁNG (mặc định) */
 :root {
     --nen: #ffffff;
     --chu: #0f172a;
@@ -7,6 +8,7 @@
     color-scheme: light;
 }
 
+/* Bảng màu chế độ TỐI, áp dụng khi body có class .toi */
 body.toi {
     --nen: #0f172a;
     --chu: #e2e8f0;
@@ -43,6 +45,7 @@ body {
     font-size: 28px;
 }
 
+/* Nút gạt bật tắt chế độ tối */
 .cong-gat {
     position: relative;
     width: 64px;
