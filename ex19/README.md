@@ -68,4 +68,4 @@ ex19/
 ## Tác giả
 
 - **Mã sinh viên:** `2551261018`
-- **Github**:`https://github.com/gh3850949-beep/cse122-2551261018`
+- **Github:** `https://github.com/gh3850949-beep/cse122-2551261018`
