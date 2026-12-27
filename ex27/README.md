@@ -4,6 +4,10 @@
 
 Trang trưng bày các danh lam thắng cảnh nổi bật dạng thẻ (Card) kết hợp hộp thoại (Dialog) hiển thị thông tin chi tiết bằng Bootstrap.
 
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.png)
+
 ## Kỹ thuật đã dùng
 
 - **HTML5 ngữ nghĩa**: Sử dụng `<main>`, `<header>`, `<section>`, `<article>` cùng `aria-label`, `aria-describedby`.
@@ -38,3 +42,14 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: Cấu trúc trang danh lam thắng cảnh và hộp thoại chi tiết.
 - `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
 - `js/script.js`: Xử lý truyền dữ liệu vào hộp thoại khi nhấn xem chi tiết.
+
+## Nguồn ảnh
+
+- `sondoong`: https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/482754gfB/anh-mo-ta.png
+- `fansipan`: https://media-cdn-v2.laodong.vn/storage/newsportal/2020/1/9/777607/Dinh-Fansipan---Anh-.jpg
+- `phong nha`: https://bangghim.com/images/1395136129.jpg
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261027`
+- **GitHub:** `https://github.com/gh3850949-beep/cse122-2551261018`
