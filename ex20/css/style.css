@@ -245,3 +245,19 @@ main {
     color-scheme: dark;
   }
 }
+/* In trang: bỏ nền và thanh nút, giữ lại ảnh */
+@media print {
+  body {
+    background: #ffffff;
+    color: #000000;
+    padding: 0;
+  }
+
+  .thanh-nut {
+    display: none;
+  }
+
+  .khung-anh {
+    box-shadow: none;
+  }
+}
