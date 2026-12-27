@@ -109,3 +109,18 @@ main {
     padding: 16px 14px 32px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img,
+  .lop-phu {
+    transition: none;
+  }
+
+  .o-anh:hover img {
+    transform: none;
+  }
+
+  .lop-phu {
+    opacity: 1;
+  }
+}
