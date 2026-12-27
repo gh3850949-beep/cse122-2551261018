@@ -38,6 +38,20 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - **Phím tắt và bàn phím:** Nhấn `Enter` trong ô nhập để thêm việc. Dùng `Tab` để chọn ô đánh dấu, rồi nhấn `Space` hoặc `Enter` để đổi trạng thái hoàn thành.
 - **Lưu dữ liệu:** Danh sách được lưu trong trình duyệt bằng `localStorage`. Tải lại trang sẽ không mất các việc đã thêm.
 
+## Cấu trúc thư mục
+
+```text
+ex16/
+├── css/
+│   └── style.css
+├── images/
+│   └── page_illustration.png
+├── js/
+│   └── script.js
+├── index.html
+└── README.md
+```
+
 ## Tệp chính
 
 - `index.html`: cấu trúc biểu mẫu nhập công việc, danh sách và phần chân trang thống kê.
