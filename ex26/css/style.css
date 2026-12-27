@@ -25,3 +25,13 @@ body {
   background-color: var(--primary-color);
   color: var(--on-primary-color);
 }
+
+.club-card .form-control {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+.club-card .form-control:focus {
+  border-color: var(--primary-color);
+}
