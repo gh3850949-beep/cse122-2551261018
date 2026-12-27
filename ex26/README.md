@@ -4,6 +4,10 @@
 
 Trang biểu mẫu đăng ký tham gia Câu lạc bộ Lập trình Web sử dụng Bootstrap Form, Grid và kiểm tra dữ liệu đầu vào.
 
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.png)
+
 ## Kỹ thuật đã dùng
 
 - **HTML5 ngữ nghĩa**: Sử dụng `<main>`, `<section>`, `<header>`, `<form>` cùng thuộc tính `aria-labelledby`, `role="group"`.
@@ -38,3 +42,8 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: Cấu trúc trang biểu mẫu đăng ký CLB Lập trình Web.
 - `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
 - `js/script.js`: Xử lý sự kiện và kiểm tra dữ liệu biểu mẫu.
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261027`
+- **GitHub:** `https://github.com/gh3850949-beep/cse122-2551261018`
