@@ -4,6 +4,7 @@
     --the: #f1f5f9;
     --vien: #e2e8f0;
     --nhan: #2563eb;
+    color-scheme: light;
 }
 
 body.toi {
@@ -12,6 +13,7 @@ body.toi {
     --the: #1e293b;
     --vien: #334155;
     --nhan: #60a5fa;
+    color-scheme: dark;
 }
 
 * {
