@@ -71,3 +71,9 @@ ex21/
 
 - **Mã sinh viên:** `2551261018`
 - **GitHub:** `https://github.com/gh3850949-beep/cse122-2551261018`
+
+## Ghi chú
+
+- Trang chỉ dùng HTML và CSS, không cần JavaScript.
+- Ảnh quảng cáo được để `loading="lazy"` để trang tải nhanh hơn.
+- Khi in trang, menu và cột quảng cáo tự ẩn.
