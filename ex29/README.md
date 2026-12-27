@@ -4,6 +4,10 @@
 
 Trang hiển thị bảng kết quả học tập của sinh viên với bảng đáp ứng (Responsive Table) và nhãn trạng thái (Badge) bằng Bootstrap.
 
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.png)
+
 ## Kỹ thuật đã dùng
 
 - **HTML5 ngữ nghĩa**: Sử dụng `<main>`, `<article>`, `<header>`, `<section>` và `<table>` với `scope="col"`.
@@ -38,3 +42,8 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: Cấu trúc trang bảng kết quả học tập sinh viên.
 - `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
 - `js/script.js`: Xử lý tương tác cho bảng kết quả học tập.
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261027`
+- **GitHub:** `https://github.com/gh3850949-beep/cse122-2551261018`
