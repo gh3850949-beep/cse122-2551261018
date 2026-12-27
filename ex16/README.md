@@ -4,6 +4,14 @@
 
 Trang ứng dụng quản lý danh sách việc cần làm (To-do list) cho phép thêm công việc mới, đánh dấu hoàn thành, xóa công việc và thống kê số việc chưa hoàn thành bằng JavaScript.
 
+## Tính năng
+
+- Thêm việc mới bằng ô nhập hoặc phím `Enter`.
+- Đánh dấu việc đã hoàn thành bằng chuột hoặc bàn phím.
+- Xoá từng việc khỏi danh sách.
+- Đếm số việc chưa hoàn thành ở chân trang.
+- Lưu danh sách trong trình duyệt bằng `localStorage`.
+
 ## Minh họa
 
 ![Ảnh minh họa](images/page_illustration.png)
