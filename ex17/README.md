@@ -27,6 +27,13 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để dùng biểu mẫu.
 
+## Quy tắc kiểm tra dữ liệu
+
+- **Họ và tên:** không để trống, ít nhất 2 ký tự, tối đa 100 ký tự.
+- **Email:** không để trống, có dạng tên@tên-miền, tối đa 254 ký tự, phần trước `@` tối đa 64 ký tự.
+- **Mật khẩu:** không để trống, ít nhất 6 ký tự.
+- **Xác nhận mật khẩu:** không để trống và phải giống mật khẩu.
+
 ## Tệp chính
 
 - `index.html`: cấu trúc biểu mẫu và các vùng thông báo lỗi.
