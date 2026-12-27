@@ -124,3 +124,28 @@ main {
     opacity: 1;
   }
 }
+
+@media print {
+  .page-header {
+    background: none;
+    color: #000;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .o-anh {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .lop-phu {
+    position: static;
+    opacity: 1;
+    padding: 6px 0;
+    color: #000;
+    background: none;
+  }
+}
