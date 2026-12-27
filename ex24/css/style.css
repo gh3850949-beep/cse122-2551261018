@@ -210,3 +210,23 @@ body {
   }
 }
 
+/* ===== Màn hình nhỏ: một cột ===== */
+@media (max-width: 600px) {
+  .pricing {
+    padding: 36px 16px 48px;
+  }
+
+  .plans {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .plan.hot {
+    grid-column: auto;
+  }
+
+  .plan.hot:hover {
+    transform: translateY(-6px);
+  }
+}
+
