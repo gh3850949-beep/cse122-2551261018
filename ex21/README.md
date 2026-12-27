@@ -38,6 +38,22 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
 
+## Cấu trúc thư mục
+
+```
+ex21/
+├── css/
+│   └── style.css
+├── images/
+│   ├── LogoTT.gif
+│   ├── Nen_banner.jpg
+│   ├── Qcao01.gif
+│   ├── Qcao02.gif
+│   └── page_illustration.png
+├── index.html
+└── README.md
+```
+
 ## Tệp chính
 
 - `index.html`: cấu trúc trang hệ thống bài tập Lập trình Web.
