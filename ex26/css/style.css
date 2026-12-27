@@ -51,3 +51,13 @@ body {
     margin-right: 0;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #121416;
+    --card-bg: #1c1f23;
+    --text-color: #e6e8eb;
+    --border-color: #3a4047;
+    --primary-color: #067a43;
+  }
+}
