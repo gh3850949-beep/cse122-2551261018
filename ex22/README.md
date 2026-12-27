@@ -34,6 +34,20 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem và thử chuyển đổi theme.
 
+## Cấu trúc thư mục
+
+```
+ex22/
+├── css/
+│   └── style.css
+├── images/
+│   └── page_illustration.png
+├── js/
+│   └── script.js
+├── index.html
+└── README.md
+```
+
 ## Tệp chính
 
 - `index.html`: cấu trúc trang giới thiệu chế độ Tối / Sáng.
