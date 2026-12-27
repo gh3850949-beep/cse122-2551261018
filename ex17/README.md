@@ -27,6 +27,20 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để dùng biểu mẫu.
 
+## Cấu trúc thư mục
+
+```text
+ex17/
+├── css/
+│   └── style.css
+├── images/
+│   └── page_illustration.png
+├── js/
+│   └── script.js
+├── index.html
+└── README.md
+```
+
 ## Quy tắc kiểm tra dữ liệu
 
 - **Họ và tên:** không để trống, ít nhất 2 ký tự, tối đa 100 ký tự.
