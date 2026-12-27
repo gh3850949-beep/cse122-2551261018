@@ -11,3 +11,10 @@ form.addEventListener('submit', function (e) {
   const lop = document.getElementById('lop').value;
   const kyNang = document.querySelector('input[name="kn"]:checked').value;
 
+  ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+  ketQua.classList.remove('d-none');
+});
+
+form.addEventListener('reset', function () {
+  ketQua.classList.add('d-none');
+});
