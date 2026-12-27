@@ -1,0 +1,235 @@
+:root {
+  --color-bg: #f3f5f7;
+  --color-text: #1c2226;
+  --color-btn-bg: #ffffff;
+  --color-btn-border: #c9d1d9;
+  --color-btn-text: #1c2226;
+  --color-btn-hover: #e8edf1;
+
+  --color-frame: #1c2226;
+  --color-accent: #0d6efd;
+  --color-accent-text: #ffffff;
+
+  --color-gold-light: #f5e19a;
+  --color-gold: #d4af37;
+  --color-gold-dark: #a67c00;
+
+  --color-glow: #ffd700;
+  --color-shadow: #7fa6c9;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+main {
+  width: 100%;
+  max-width: 720px;
+}
+
+.dau-trang {
+  text-align: center;
+}
+.dau-trang h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+}
+.dau-trang p {
+  margin: 0;
+  opacity: 0.7;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.khung-anh {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 1.25rem;
+  background: var(--color-frame);
+  border-radius: 12px;
+}
+.khung-anh figure {
+  margin: 0;
+}
+
+.chu-nghe-thuat {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 1.9rem;
+  font-style: italic;
+  font-weight: 600;
+  background: linear-gradient(
+    90deg,
+    var(--color-gold-dark),
+    var(--color-gold-light),
+    var(--color-gold)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.anh {
+  display: block;
+  max-width: 100%;
+  height: auto;
+
+  --fx-gray: 0;
+  --fx-invert: 0;
+  --fx-blur: 0px;
+  --fx-alpha: 1;
+  --fx-contrast: 1;
+  --fx-brightness: 1;
+  --fx-shadow-1: 0 0 0 transparent;
+  --fx-shadow-2: 0 0 0 transparent;
+
+  filter: grayscale(var(--fx-gray)) invert(var(--fx-invert))
+    blur(var(--fx-blur)) opacity(var(--fx-alpha))
+    contrast(var(--fx-contrast)) brightness(var(--fx-brightness))
+    drop-shadow(var(--fx-shadow-1)) drop-shadow(var(--fx-shadow-2));
+  transform: none;
+  transition:
+    filter 0.5s ease,
+    transform 0.5s ease;
+}
+
+.anh[data-effect='gray'] {
+  --fx-gray: 1;
+}
+.anh[data-effect='xray'] {
+  --fx-gray: 1;
+  --fx-invert: 1;
+}
+.anh[data-effect='invert'] {
+  --fx-invert: 1;
+}
+.anh[data-effect='fliph'] {
+  transform: scaleX(-1);
+}
+.anh[data-effect='flipv'] {
+  transform: scaleY(-1);
+}
+.anh[data-effect='glow'] {
+  --fx-shadow-1: 0 0 14px var(--color-glow);
+}
+.anh[data-effect='shadow'] {
+  --fx-shadow-1: 4px 4px 4px var(--color-shadow);
+}
+.anh[data-effect='bold-shadow'] {
+  --fx-shadow-1: 3px 3px 0 var(--color-shadow);
+  --fx-shadow-2: 6px 6px 0 var(--color-shadow);
+}
+.anh[data-effect='dropshadow'] {
+  --fx-shadow-1: 0 10px 12px var(--color-shadow);
+}
+.anh[data-effect='blur'] {
+  --fx-blur: 3px;
+}
+.anh[data-effect='wave'] {
+  filter: url(#song);
+  transform: skewX(6deg);
+}
+.anh[data-effect='mask'] {
+  /* mask: increase contrast and darken to create mask effect */
+  --fx-contrast: 1.8;
+  --fx-brightness: 0.85;
+}
+.anh[data-effect='alpha'] {
+  --fx-alpha: 0.4;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.thanh-nut button {
+  padding: 0.45rem 0.9rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--color-btn-text);
+  background: var(--color-btn-bg);
+  border: 1px solid var(--color-btn-border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+.thanh-nut button:hover {
+  background: var(--color-btn-hover);
+}
+.thanh-nut button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+.thanh-nut button.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+@media (max-width: 600px) {
+  .dau-trang h1 {
+    font-size: 1.25rem;
+  }
+  .chu-nghe-thuat {
+    font-size: 1.5rem;
+  }
+  .thanh-nut button {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anh,
+  .thanh-nut button {
+    transition: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #05090c;
+    --color-text: #e6edf3;
+    --color-btn-bg: #1c2226;
+    --color-btn-border: #30363d;
+    --color-btn-text: #e6edf3;
+    --color-btn-hover: #272f35;
+    color-scheme: dark;
+  }
+}
