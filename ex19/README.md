@@ -55,6 +55,12 @@ ex19/
 └── README.md
 ```
 
+## Ghi chú
+
+- Màu sắc dùng biến CSS trong `:root`, đổi giao diện chỉ cần sửa một chỗ.
+- Giao diện tối tự bật khi hệ điều hành ở chế độ tối.
+- Dưới 768px trang chuyển về một cột, dưới 480px giảm khoảng đệm.
+
 ## Nguồn ảnh
 
 - `muine.jpg`: [kkday.com](https://www.kkday.com/vi/blog/wp-content/uploads/0sm6ao7xebt1693753714201.jpg)
