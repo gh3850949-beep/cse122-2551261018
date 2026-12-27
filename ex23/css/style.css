@@ -59,6 +59,7 @@ main {
 .o-anh img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   transition: transform 0.35s ease;
