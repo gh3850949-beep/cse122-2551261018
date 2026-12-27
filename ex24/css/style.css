@@ -230,3 +230,18 @@ body {
   }
 }
 
+/* ===== Giảm chuyển động cho người dùng cần ===== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+  .plan:hover,
+  .plan.hot:hover {
+    transform: none;
+  }
+}
+
