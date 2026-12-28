@@ -1,277 +1,183 @@
-/* ===== Biến màu và thiết lập chung ===== */
 :root {
-  --xanh: #2563eb;
-  --xanh-dam: #1e3a8a;
-  --tim: #7c3aed;
-  --chu-dam: #1f2937;
-  --chu-nhat: #6b7280;
-  --vien: #e5e7eb;
-  --nen: #f8fafc;
-  --trang: #ffffff;
-  --bong: 0 4px 14px rgb(15 23 42 / 8%);
-  --bong-noi: 0 18px 40px rgb(30 58 138 / 22%);
-  --bo-goc: 16px;
-  --chuyen: 240ms ease;
+  --color-bg: #f1f3fb;
+  --color-surface: #ffffff;
+  --color-text: #1e2438;
+  --color-text-muted: #64708a;
+  --color-border: #e2e8f0;
+  --color-primary: #4f46e5;
+  --color-primary-text: #ffffff;
+  --color-badge-text: #4338ca;
+  --color-badge-bg: #eef2ff;
+  --color-btn-bg: #eff2f7;
+  --color-price-text: #1e293b;
+  --color-price-unit: #64748b;
+  --shadow-card: 0 4px 14px rgba(30, 36, 56, 0.08);
+  --shadow-hot: 0 18px 40px rgba(79, 70, 229, 0.22);
 }
 
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-  color: var(--chu-dam);
-  background: var(--nen);
-  line-height: 1.6;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
 }
 
-/* ===== Khung trang và phần tiêu đề ===== */
 .pricing {
-  max-width: 1080px;
+  max-width: 960px;
   margin: 0 auto;
-  padding: 56px 20px 72px;
+  padding: 40px 20px;
 }
 
 .pricing-header {
   text-align: center;
-  max-width: 620px;
-  margin: 0 auto 44px;
+  margin-bottom: 40px;
 }
 
 .pricing-header h1 {
-  margin: 0 0 12px;
-  font-size: clamp(26px, 4vw, 40px);
-  letter-spacing: -0.5px;
+  font-size: 1.9rem;
 }
 
 .pricing-header p {
-  margin: 0;
-  color: var(--chu-nhat);
+  color: var(--color-text-muted);
+  margin-top: 6px;
 }
 
-/* ===== Lưới ba cột cho các gói ===== */
 .plans {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  align-items: start;
+  gap: 20px;
+  align-items: stretch;
 }
 
-/* ===== Thẻ của từng gói ===== */
 .plan {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 28px 24px 26px;
-  background: var(--trang);
-  border: 1px solid var(--vien);
-  border-radius: var(--bo-goc);
-  box-shadow: var(--bong);
-  transition: transform var(--chuyen), box-shadow var(--chuyen),
-    border-color var(--chuyen);
+  align-items: center;
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 26px 22px;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
-/* ===== Nhãn nhỏ trên đầu mỗi gói ===== */
 .badge {
-  align-self: flex-start;
-  padding: 4px 10px;
-  font-size: 11px;
+  background: var(--color-badge-bg);
+  color: var(--color-badge-text);
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.8px;
-  color: var(--xanh-dam);
-  background: #dbeafe;
+  padding: 4px 12px;
   border-radius: 999px;
 }
 
-/* ===== Tên gói và giá ===== */
 .plan-name {
-  margin: 0;
-  font-size: 20px;
+  font-size: 1.1rem;
+  margin-top: 12px;
+}
+
+.plan:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hot);
 }
 
 .price {
-  display: flex;
-  align-items: baseline;
-  gap: 4px;
-  margin: 0;
-  color: var(--xanh-dam);
+  margin: 6px 0 18px;
+  color: var(--color-price-text);
 }
 
 .price strong {
-  font-size: 38px;
-  line-height: 1;
+  font-size: 36px;
+  font-weight: 800;
 }
 
 .price span {
   font-size: 14px;
-  color: var(--chu-nhat);
+  color: var(--color-price-unit);
+  margin-left: 4px;
 }
 
-/* ===== Danh sách quyền lợi ===== */
 .features {
-  margin: 0;
-  padding: 0;
   list-style: none;
+  flex: 1;
   display: grid;
-  gap: 8px;
-  color: var(--chu-nhat);
+  gap: 10px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 24px;
 }
 
-.features li {
-  position: relative;
-  padding-left: 24px;
-  font-size: 15px;
-}
-
-.features li::before {
-  content: "\2713";
-  position: absolute;
-  left: 0;
-  color: var(--xanh);
-  font-weight: 700;
-}
-
-/* ===== Nút hành động ===== */
 .btn {
   display: block;
-  margin-top: auto;
-  padding: 12px 18px;
-  text-align: center;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--color-btn-bg);
+  color: var(--color-text);
+  font-weight: 700;
   text-decoration: none;
-  font-weight: 600;
-  color: var(--xanh-dam);
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
-  border-radius: 10px;
-  transition: background var(--chuyen), color var(--chuyen),
-    border-color var(--chuyen);
+  transition: filter 0.2s;
 }
 
-.btn:hover,
-.btn:focus-visible {
-  background: var(--xanh);
-  border-color: var(--xanh);
-  color: var(--trang);
-}
-
-/* ===== Gói phổ biến được làm nổi bật ===== */
-.plan.hot {
-  border-color: var(--xanh);
-  box-shadow: var(--bong-noi);
-  padding-top: 34px;
-  padding-bottom: 32px;
-}
-
-.plan.hot .badge {
-  color: var(--trang);
-  background: linear-gradient(135deg, var(--xanh), var(--tim));
+.btn:hover {
+  filter: brightness(0.95);
 }
 
 .btn-primary {
-  color: var(--trang);
-  background: linear-gradient(135deg, var(--xanh), var(--tim));
-  border-color: transparent;
+  background: var(--color-primary);
+  color: var(--color-primary-text);
 }
 
-.btn-primary:hover,
-.btn-primary:focus-visible {
-  filter: brightness(1.08);
-  color: var(--trang);
-}
-
-/* ===== Hiệu ứng khi rê chuột lên thẻ ===== */
-.plan:hover {
-  transform: translateY(-6px);
-  border-color: #c7d2fe;
-  box-shadow: var(--bong-noi);
+.plan.hot {
+  border: 2px solid var(--color-primary);
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hot);
 }
 
 .plan.hot:hover {
-  transform: translateY(-10px) scale(1.02);
+  transform: translateY(-16px);
 }
 
-.plan:hover .badge {
-  transform: translateY(-1px);
-}
-
-.badge {
-  transition: transform var(--chuyen), background var(--chuyen);
-}
-
-/* ===== Màn hình vừa: hai cột ===== */
-@media (max-width: 900px) {
-  .plans {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .plan.hot {
-    grid-column: 1 / -1;
-  }
-}
-
-/* ===== Màn hình nhỏ: một cột ===== */
-@media (max-width: 600px) {
-  .pricing {
-    padding: 36px 16px 48px;
-  }
-
+@media (max-width: 768px) {
   .plans {
     grid-template-columns: 1fr;
-    gap: 18px;
   }
 
-  .plan.hot {
-    grid-column: auto;
-  }
-
-  .plan.hot:hover {
-    transform: translateY(-6px);
-  }
-}
-
-/* ===== Giảm chuyển động cho người dùng cần ===== */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-  }
-
-  .plan:hover,
+  .plan.hot,
   .plan.hot:hover {
     transform: none;
   }
 }
 
-/* ===== Khi in trang ===== */
-@media print {
-  body {
-    background: #fff;
-  }
-
-  .pricing {
-    max-width: none;
-    padding: 0;
-  }
-
-  .plan {
-    box-shadow: none;
-    break-inside: avoid;
-  }
-
-  .btn {
-    display: none;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0f1220;
+    --color-surface: #1a1e33;
+    --color-text: #eef0fa;
+    --color-text-muted: #9aa3bd;
+    --color-border: #2c3250;
+    --color-badge-bg: #2a2d5c;
+    --color-badge-text: #c7d2fe;
+    --color-btn-bg: #272c47;
+    --color-price-text: #eef0fa;
+    --color-price-unit: #9aa3bd;
+    --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.4);
+    --shadow-hot: 0 18px 40px rgba(79, 70, 229, 0.35);
   }
 }
 
-/* ===== Mục lục ghi chú =====
-   1. Biến màu dùng chung ở :root.
-   2. Điểm ngắt: 900px chuyển hai cột, 600px chuyển một cột.
-   3. Gói .hot luôn đứng riêng một hàng ở màn hình vừa.
-   4. Hiệu ứng tắt khi người dùng bật giảm chuyển động.
-*/
 
 /* ===== Lớp ẩn cho trình đọc màn hình ===== */
 .sr-only {
@@ -285,4 +191,3 @@ body {
   white-space: nowrap;
   border: 0;
 }
-

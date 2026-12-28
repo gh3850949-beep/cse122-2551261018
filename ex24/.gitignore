@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+*.log
+node_modules/
+.tmp_
+=======
 # OS files
 .DS_Store
 Thumbs.db
@@ -23,3 +28,4 @@ build/
 .env
 .env.*
 *.zip
+>>>>>>> bfcd26103602907e1c4d0c5b2c859488d45bad71

@@ -1,8 +1,8 @@
-# Bài tập HTML và CSS - Bài 24: Bảng giá khoá học có hiệu ứng
+# Bài tập HTML và CSS - Bài 24: Bảng giá khoá học
 
 ## Mô tả
 
-Trang bảng giá ba gói khoá học: Starter, Pro và Team. Gói Pro là gói phổ biến, được làm nổi bật bằng viền xanh, bóng đổ và nhãn màu. Khi rê chuột lên một thẻ, thẻ nâng lên nhẹ, còn nút bên trong đổi màu.
+Trang hiển thị bảng giá các khoá học với bố cục thẻ so sánh rõ ràng bằng HTML và CSS.
 
 ## Minh họa
 
@@ -10,39 +10,40 @@ Trang bảng giá ba gói khoá học: Starter, Pro và Team. Gói Pro là gói 
 
 ## Kỹ thuật đã dùng
 
-- **CSS Grid**: Lưới ba cột cho ba gói, tự đổi thành hai cột rồi một cột trên màn hình nhỏ.
-- **`transform: translateY()` và `transition`**: Thẻ nâng lên khi rê chuột, gói phổ biến nâng cao hơn và phóng to 1.02 lần.
-- **`box-shadow` và `border`**: Gói phổ biến có bóng đổ đậm hơn để tách khỏi hai gói còn lại.
-- **`linear-gradient`**: Nhãn và nút của gói phổ biến dùng chuyển màu xanh sang tím.
-- **Biến CSS `:root`**: Màu, bóng đổ, bo góc và thời gian chuyển động khai báo một chỗ, dùng lại ở mọi nơi.
-- **`::before` với dấu tích**: Mỗi dòng quyền lợi có dấu ✓ vẽ bằng CSS, không cần ảnh.
-- **`@media (prefers-reduced-motion: reduce)`**: Tắt hiệu ứng chuyển động cho người dùng cần.
-- **`@media print`**: Bỏ bóng đổ và ẩn nút khi in trang.
-- **`.sr-only`**: Thêm nhãn ẩn cho trình đọc màn hình ở gói phổ biến.
+- **HTML5 ngữ nghĩa**: Sử dụng `<main>`, `<header>`, `<section>`, `<article>` để tổ chức các gói khoá học.
+- **CSS Grid (`repeat(3, 1fr)`)**: Bố cục 3 cột bằng nhau cho các thẻ bảng giá (`.plans`).
+- **Flexbox (`flex-direction: column`)**: Căn chỉnh nội dung bên trong từng thẻ (`.plan`) thẳng hàng và đẩy nút hành động đồng đều.
+- **CSS Variables (`:root`)**: Quản lý bảng màu, đổ bóng (`--shadow-card`, `--shadow-hot`) và làm nổi bật gói phổ biến (`.plan.hot`).
+- **Hiệu ứng Hover**: Nâng thẻ (`transform: translateY(-6px)`) và tăng đổ bóng mượt mà bằng `transition`.
+- **Gói nổi bật (`.plan.hot`)**: Viền chàm `2px solid #4f46e5`, nhấc thẻ bằng `transform: translateY(-10px)` và đổ bóng `0 18px 40px rgba(79, 70, 229, 0.22)`.
+- **Responsive**: Dưới `768px`, lưới chuyển thành 1 cột và bỏ `translateY` của gói Pro.
+- **Chế độ tối**: Hỗ trợ `prefers-color-scheme: dark` bằng cách đổi giá trị các biến CSS trong `:root`.
 
-## Cấu trúc thư mục
+## Cài đặt
 
-```
-ex24/
-├── css/
-│   └── style.css
-├── images/
-│   └── page_illustration.png
-├── index.html
-└── README.md
-```
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
 
-## Cách chạy
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: _Ritwick Dey_) từ mục Extensions (`Ctrl + Shift + X`).
 
-Không cần cài thêm thư viện. Mở `index.html` bằng trình duyệt, hoặc dùng extension **Live Server** trong Visual Studio Code để trang tự tải lại khi sửa.
+## Cách sử dụng
+
+- **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy bằng web server cục bộ (cần Python 3):** Chạy lệnh sau tại thư mục gốc repository:
+
+  ```bash
+  python -m http.server 8000
+  # mở http://localhost:8000/ex24/
+  ```
+
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem bảng giá.
+
+## Tệp chính
+
+- `index.html`: cấu trúc bảng giá khoá học.
+- `css/style.css`: định dạng giao diện và bố cục các gói khoá học.
 
 ## Tác giả
 
-- **Mã sinh viên:** `2551261018`
+- **Mã sinh viên:** `2551261027`
 - **GitHub:** `https://github.com/gh3850949-beep/cse122-2551261018`
-
-## Ghi chú
-
-- Hiệu ứng chỉ chạy khi rê chuột, nên trên điện thoại thẻ không nâng lên. Nội dung vẫn đọc đủ.
-- Ba nút trong trang là liên kết mẫu `href="#"`, chưa nối tới trang đăng ký thật.
-- `page_illustration.png` là ảnh chụp màn hình của chính trang này ở khổ 1100px.
