@@ -1,158 +1,140 @@
-/* ===== Bảng màu dùng chung ===== */
 :root {
-  --xanh-dam: #14532d;
-  --mau-chu: #1f2937;
-  --mau-nen: #f8fafc;
+  --color-bg: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-text: #1e293b;
+  --color-text-muted: #64748b;
+  --color-caption: #ffffff;
+  --color-overlay-start: rgba(0, 0, 0, 0);
+  --color-overlay-end: rgba(0, 0, 0, 0.75);
+  --color-shadow: rgba(15, 23, 42, 0.15);
+
+  --radius: 12px;
+  --gap: 16px;
+  --img-height: 180px;
+  --transition: 0.4s ease;
 }
 
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--mau-nen);
-  color: var(--mau-chu);
-  line-height: 1.5;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  padding: 24px;
 }
 
 .page-header {
-  padding: 28px 20px;
   text-align: center;
-  background: var(--xanh-dam);
-  color: #f0fdf4;
+  margin-bottom: 24px;
 }
 
 .page-header h1 {
-  margin: 0 0 8px;
-  font-size: 1.5rem;
+  font-size: 1.75rem;
+  margin-bottom: 6px;
 }
 
 .page-header p {
-  margin: 0;
-  font-size: 0.95rem;
+  color: var(--color-text-muted);
 }
 
-main {
-  padding: 24px 20px 40px;
-}
-
-/* ===== Lưới thư viện ảnh ===== */
 .gallery {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  gap: var(--gap);
   max-width: 1000px;
   margin: 0 auto;
 }
 
 .o-anh {
   position: relative;
-  margin: 0;
   overflow: hidden;
-  border-radius: 10px;
-  background: #0f172a;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: 0 4px 14px var(--color-shadow);
 }
 
 .o-anh img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
+  height: var(--img-height);
   object-fit: cover;
-  transition: transform 0.35s ease;
+  transition: transform var(--transition);
 }
 
-/* Phóng to ảnh khi rê chuột */
-.o-anh:hover img {
-  transform: scale(1.08);
+.o-anh:hover img,
+.o-anh:focus-within img {
+  transform: scale(1.12);
 }
-/* ===== Lớp phủ chú thích ===== */
+
 .lop-phu {
   position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  gap: 4px;
-  padding: 14px;
-  color: #f8fafc;
-  background: linear-gradient(to top, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0));
-  opacity: 0;
-  transition: opacity 0.3s ease;
+  inset: auto 0 0;
+  padding: 10px 14px;
+  color: var(--color-caption);
+  background: linear-gradient(
+    to bottom,
+    var(--color-overlay-start),
+    var(--color-overlay-end)
+  );
 }
 
 .lop-phu strong {
-  font-size: 1rem;
+  display: block;
+  font-size: 0.95rem;
 }
 
 .lop-phu span {
-  font-size: 0.82rem;
-  opacity: 0.9;
+  display: block;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  font-size: 0.8rem;
+  transition:
+    max-height var(--transition),
+    opacity var(--transition);
 }
 
-.o-anh:hover .lop-phu {
+.o-anh:hover .lop-phu span {
+  max-height: 3em;
   opacity: 1;
 }
 
-/* ===== Giao diện theo kích thước màn hình ===== */
-@media (max-width: 720px) {
+@media (hover: none) {
+  .lop-phu span {
+    max-height: 3em;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 900px) {
   .gallery {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 560px) {
+  body {
+    padding: 16px;
+  }
   .gallery {
     grid-template-columns: 1fr;
-    gap: 14px;
   }
-
-  main {
-    padding: 16px 14px 32px;
+  .page-header h1 {
+    font-size: 1.4rem;
   }
 }
 
-/* Giảm chuyển động khi người dùng yêu cầu */
-@media (prefers-reduced-motion: reduce) {
-  .o-anh img,
-  .lop-phu {
-    transition: none;
-  }
-
-  .o-anh:hover img {
-    transform: none;
-  }
-
-  .lop-phu {
-    opacity: 1;
-  }
-}
-
-/* ===== Kiểu khi in ===== */
-@media print {
-  .page-header {
-    background: none;
-    color: #000;
-  }
-
-  .gallery {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-  }
-
-  .o-anh {
-    box-shadow: none;
-    break-inside: avoid;
-  }
-
-  .lop-phu {
-    position: static;
-    opacity: 1;
-    padding: 6px 0;
-    color: #000;
-    background: none;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-text: #f1f5f9;
+    --color-text-muted: #94a3b8;
+    --color-overlay-end: rgba(0, 0, 0, 0.85);
+    --color-shadow: rgba(0, 0, 0, 0.6);
   }
 }

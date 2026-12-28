@@ -17,9 +17,13 @@ npm-debug.log*
 # Dependencies & Build
 node_modules/
 dist/
+<<<<<<< HEAD
+build/
+=======
 build/
 
 # Biến môi trường và tệp nén tạm
 .env
 .env.*
 *.zip
+>>>>>>> bfcd26103602907e1c4d0c5b2c859488d45bad71
