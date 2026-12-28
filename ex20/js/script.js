@@ -1,28 +1,22 @@
 const anh = document.querySelector('#anh');
 const cacNut = document.querySelectorAll('.thanh-nut button');
-const thayDoiHieuUng = (effect) => {
+const thayDoiHieuUng = (nut) => {
   cacNut.forEach((n) => {
-    n.classList.remove('active');
-    n.setAttribute('aria-pressed', 'false');
+    const dangChon = n === nut;
+    n.classList.toggle('active', dangChon);
+    n.setAttribute('aria-pressed', String(dangChon));
   });
 
-  const nutActive = document.querySelector('.thanh-nut button.active');
-  if (nutActive) {
-    nutActive.classList.add('active');
-    nutActive.setAttribute('aria-pressed', 'true');
-  }
-
-  anh.dataset.effect = effect;
+  anh.dataset.effect = nut.dataset.effect;
 };
 
 cacNut.forEach((nut) => {
   nut.addEventListener('click', () => {
-    const effect = nut.dataset.effect;
-    thayDoiHieuUng(effect);
+    thayDoiHieuUng(nut);
 
-    const thongBao = document.querySelector('p.sr-only');
+    const thongBao = document.getElementById('hieu-ung-hien-tai');
     if (thongBao) {
-      thongBao.textContent = 'Hiệu ứng: ' + nut.textContent;
+      thongBao.textContent = 'Hiệu ứng hiện tại: ' + nut.textContent.trim();
     }
   });
 });

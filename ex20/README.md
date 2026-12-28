@@ -43,6 +43,28 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `js/script.js`: xử lý tương tác hiệu ứng trên trang.
 - `images/hoahong.gif`: hình ảnh hoa hồng dùng để minh họa hiệu ứng.
 
+## Cấu trúc thư mục
+
+```
+ex20/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+│   ├── hoahong.gif
+│   └── page_illustration.png
+└── README.md
+```
+
+## Ghi chú
+
+- Bảng màu gom trong `:root`, đổi màu chỉ cần sửa một chỗ.
+- Giao diện tự chuyển sang bảng màu tối khi hệ điều hành ở chế độ tối.
+- Nút đang chọn có `aria-pressed="true"` để trình đọc màn hình đọc đúng trạng thái.
+- Hiệu ứng tắt chuyển động khi hệ điều hành bật chế độ giảm chuyển động.
+
 ## Nguồn ảnh
 
 - `hoahong.gif`: ảnh hoa hồng động do đề bài cung cấp.

@@ -7,6 +7,7 @@
       name="description"
       content="Bài tập hiệu ứng ảnh bằng CSS3 Filter và Transform"
     />
+    <meta name="author" content="Vũ Thị Hương Giang" />
     <title>Hiệu ứng ảnh CSS3</title>
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
@@ -69,7 +70,13 @@
           Ảnh động một bông hoa hồng đỏ trên nền tối, dùng để thử các hiệu ứng
           CSS.
         </p>
-        <p id="hieu-ung-hien-tai" class="sr-only" aria-live="polite" aria-atomic="true">
+        <p
+          id="hieu-ung-hien-tai"
+          class="sr-only"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        >
           Hiệu ứng hiện tại: Gray
         </p>
       </section>
@@ -119,7 +126,7 @@
         <button type="button" aria-pressed="false" data-effect="alpha">
           Alpha
         </button>
-      </nav>
+      </div>
     </main>
   </body>
 </html>
