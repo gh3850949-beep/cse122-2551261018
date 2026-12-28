@@ -4,6 +4,10 @@
 
 Trang bảng điều khiển quản trị học phần Web (CSE.TLU Admin) gồm thanh điều hướng bên (Sidebar), thẻ thống kê và thanh tiến trình (Progress Bar) bằng Bootstrap.
 
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.png)
+
 ## Kỹ thuật đã dùng
 
 - **HTML5 ngữ nghĩa**: Sử dụng `<aside>`, `<nav>`, `<main>`, `<header>`, `<section>`, `<article>`.
@@ -37,3 +41,8 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - `index.html`: Cấu trúc trang bảng điều khiển quản trị CSE.TLU Admin.
 - `css/style.css`: Tùy chỉnh bố cục Sidebar và giao diện trang quản trị.
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261027`
+- **GitHub:** `https://github.com/gh3850949-beep/cse122-2551261018`
